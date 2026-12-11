@@ -3,7 +3,7 @@
 </a>
 
 I build web products end to end: **Java and Spring Boot APIs** underneath, **React and TypeScript** on top.
-2+ years of professional work at Quantum Developers, remote from Cuenca, Ecuador (UTC−5). **Open to remote roles.**
+2+ years of professional work at Quantum Developers, remote from Ecuador (UTC−5). **Open to remote roles in any time zone:** US, Latin America or Europe.
 
 **[Portfolio](https://manuelceron.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/manuel-cer%C3%B3n-564b52304/)** · **[CV (PDF)](https://manuelceron.vercel.app/files/CV_Manuel_EN.pdf)** · juanmanuelceronfernandez123@gmail.com
 
@@ -28,4 +28,4 @@ I build web products end to end: **Java and Spring Boot APIs** underneath, **Rea
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,nextjs,postgres,redis,aws,docker&theme=dark" alt="Java, Spring Boot, React, TypeScript, Next.js, PostgreSQL, Redis, AWS, Docker" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,adonis,react,ts,nextjs,postgres,mysql,redis,aws,docker&theme=dark" alt="Java, Spring Boot, Node.js, AdonisJS, React, TypeScript, Next.js, PostgreSQL, MySQL, Redis, AWS, Docker" />
